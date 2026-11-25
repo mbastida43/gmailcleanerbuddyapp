@@ -8,6 +8,25 @@ Uma seção por versão, a mais nova em cima.
 
 ---
 
+## 1.17 (versionCode 18)
+
+Resposta ao aviso da Play de **falsificação de identidade** (prazo 30/11/2026): o app passa a se
+chamar **Inbox Cleaner Buddy**, sem "Gmail" no nome, e o logo da tela inicial deixa de ser o "G"
+nas cores do Google e vira o ícone próprio (envelope + vassoura). O pacote
+`com.mbastida.gmailcleanerbuddy` não muda.
+
+### 🇧🇷 Português (pt-BR)
+```
+O app agora se chama Inbox Cleaner Buddy e ganhou logo próprio. Nada muda no funcionamento: ele continua funcionando com a sua conta Gmail do mesmo jeito. App independente, sem vínculo com o Google.
+```
+
+### 🇺🇸 English (en-US)
+```
+The app is now called Inbox Cleaner Buddy and has its own logo. Nothing else changes: it still works with your Gmail account the same way. Independent app, not affiliated with Google.
+```
+
+---
+
 ## 1.16 (versionCode 17)
 
 O que o testador percebe: nada, a não ser que toque em **Sair** — aí a próxima análise volta a

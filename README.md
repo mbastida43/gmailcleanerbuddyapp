@@ -1,4 +1,4 @@
-<h1 align="center">📱 Gmail Cleaner Buddy</h1>
+<h1 align="center">📱 Inbox Cleaner Buddy</h1>
 
 <p align="center">
   <em>Descubra quem mais lota a sua caixa do Gmail — e limpe com um toque.</em><br>

@@ -1,6 +1,6 @@
 {
   "appId": "com.mbastida.gmailcleanerbuddy",
-  "appName": "Gmail Cleaner Buddy",
+  "appName": "Inbox Cleaner Buddy",
   "webDir": "www",
   "plugins": {
     "SocialLogin": {

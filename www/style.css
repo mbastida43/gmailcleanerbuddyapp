@@ -28,10 +28,8 @@ body{
 .brand{display:flex;gap:14px;align-items:center;}
 
 .logo{
-  width:58px;height:58px;border-radius:18px;
-  background:linear-gradient(135deg,var(--blue),var(--green),var(--yellow),var(--red));
-  display:grid;place-items:center;color:white;font-size:26px;font-weight:900;
-  box-shadow:0 16px 40px rgba(66,133,244,.25);
+  width:58px;height:58px;border-radius:18px;display:block;
+  box-shadow:0 16px 40px rgba(18,89,107,.25);
 }
 
 h1{font-size:34px;font-weight:900;}

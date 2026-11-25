@@ -9,7 +9,7 @@ limitar o tamanho, encurte primeiro o parágrafo "Modifying".
 > local.
 
 ```text
-Gmail Cleaner Buddy helps users free up mailbox space by showing which senders have sent them the most email and moving those senders' messages to Trash on request.
+Inbox Cleaner Buddy helps users free up mailbox space by showing which senders have sent them the most email and moving those senders' messages to Trash on request.
 
 Reading: the app lists message IDs and reads only the From header and size estimate of each message (format=metadata) to rank senders. It never reads message subjects or bodies.
 

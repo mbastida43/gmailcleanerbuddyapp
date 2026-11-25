@@ -85,7 +85,7 @@ a conformidade com o **Limited Use**. Confirme que este texto (ou equivalente) e
 `privacy.html`:
 
 ```
-O uso das informações recebidas das APIs do Google pelo Gmail Cleaner Buddy adere à
+O uso das informações recebidas das APIs do Google pelo Inbox Cleaner Buddy adere à
 Política de Dados do Usuário dos Serviços de API do Google, incluindo os requisitos
 de Uso Limitado (Limited Use).
 ```

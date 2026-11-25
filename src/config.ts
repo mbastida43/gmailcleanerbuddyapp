@@ -3,7 +3,7 @@
 //
 // GOOGLE_WEB_CLIENT_ID: o client "Aplicativo da Web" do Google Cloud —
 // o plugin nativo usa esse ID para emitir o token. Já vem preenchido com
-// o client do projeto Gmail Cleaner Buddy; troque se usar outro projeto:
+// o client do projeto Inbox Cleaner Buddy; troque se usar outro projeto:
 //   npm run configure -- SEU_CLIENT_ID.apps.googleusercontent.com
 //
 // ALÉM disso é preciso existir no MESMO projeto do Google Cloud um client

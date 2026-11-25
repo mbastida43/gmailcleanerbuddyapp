@@ -1,9 +1,9 @@
-# 🛠️ Gmail Cleaner Buddy — guia técnico (Capacitor)
+# 🛠️ Inbox Cleaner Buddy — guia técnico (Capacitor)
 
 Como compilar, assinar e publicar o app Android.
 Para a visão geral do produto, veja o [README](README.md).
 
-Versão Android nativa do [Gmail Cleaner Buddy](https://github.com/mbastida43/gmailcleanerbuddy):
+Versão Android nativa do [Inbox Cleaner Buddy](https://github.com/mbastida43/gmailcleanerbuddy):
 analisa os remetentes que mais lotam sua caixa do Gmail e move os emails
 deles para a lixeira — direto do celular.
 

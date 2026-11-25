@@ -1,7 +1,7 @@
 {
   "name": "gmail-cleaner-buddy-app",
   "version": "1.0.0",
-  "description": "Gmail Cleaner Buddy — aplicativo Android nativo (Capacitor) com OAuth2 PKCE e Gmail API",
+  "description": "Inbox Cleaner Buddy — aplicativo Android nativo (Capacitor) com OAuth2 PKCE e Gmail API",
   "private": true,
   "scripts": {
     "typecheck": "tsc --noEmit",

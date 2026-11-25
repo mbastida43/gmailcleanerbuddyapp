@@ -1,4 +1,4 @@
-# Ficha da Play Store — Gmail Cleaner Buddy
+# Ficha da Play Store — Inbox Cleaner Buddy
 
 Textos prontos para colar no Play Console (Painel do app → Ficha principal da loja).
 Limites do Google: **nome do app ≤ 30 caracteres**, **descrição curta ≤ 80**,
@@ -27,17 +27,17 @@ Limites do Google: **nome do app ≤ 30 caracteres**, **descrição curta ≤ 80
 
 **Nome do app** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **Descrição curta** (≤80)
 ```
-Analise quem mais lota seu Gmail e mande esses remetentes para a lixeira.
+Veja quem mais lota sua caixa de e-mail e mande esses remetentes para a lixeira.
 ```
 
 **Descrição completa** (≤4000)
 ```
-O Gmail Cleaner Buddy encontra os remetentes que mais lotam a sua caixa de entrada e deixa você limpá-los com um toque.
+O Inbox Cleaner Buddy encontra os remetentes que mais lotam a sua caixa de entrada e deixa você limpá-los com um toque.
 
 Cansado de milhares de e-mails de newsletters, promoções e notificações? O app analisa a sua conta, monta o ranking "Top 10 Ofensores" — os endereços que mais enviam e-mails repetidos para você — e move todos os e-mails deles para a lixeira de uma vez.
 
@@ -60,7 +60,9 @@ RECURSOS
 • Categorias automáticas (redes sociais, compras, notícias e mais)
 • Interface em Português, Inglês, Espanhol, Francês, Italiano, Russo e Chinês
 
-Recupere o controle da sua caixa de entrada. Baixe o Gmail Cleaner Buddy.
+Recupere o controle da sua caixa de entrada. Baixe o Inbox Cleaner Buddy.
+
+Funciona com contas Gmail. App independente, sem vínculo com o Google. Gmail é marca registrada do Google LLC.
 ```
 
 ---
@@ -69,17 +71,17 @@ Recupere o controle da sua caixa de entrada. Baixe o Gmail Cleaner Buddy.
 
 **App name** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **Short description** (≤80)
 ```
-See who floods your Gmail the most and send those senders to the trash.
+See who floods your inbox the most and send those senders to the trash.
 ```
 
 **Full description** (≤4000)
 ```
-Gmail Cleaner Buddy finds the senders that flood your inbox the most and lets you clean them out with a single tap.
+Inbox Cleaner Buddy finds the senders that flood your inbox the most and lets you clean them out with a single tap.
 
 Tired of thousands of newsletters, promotions and notifications? The app scans your account, builds the "Top 10 Offenders" ranking — the addresses that send you the most repeated emails — and moves all of their emails to the trash at once.
 
@@ -102,7 +104,9 @@ FEATURES
 • Automatic categories (social, shopping, news and more)
 • Interface in Portuguese, English, Spanish, French, Italian, Russian and Chinese
 
-Take back control of your inbox. Download Gmail Cleaner Buddy.
+Take back control of your inbox. Download Inbox Cleaner Buddy.
+
+Works with Gmail accounts. Independent app, not affiliated with or endorsed by Google. Gmail is a trademark of Google LLC.
 ```
 
 ---
@@ -111,17 +115,17 @@ Take back control of your inbox. Download Gmail Cleaner Buddy.
 
 **Nombre de la app** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **Descripción corta** (≤80)
 ```
-Descubre quién llena más tu Gmail y envía esos remitentes a la papelera.
+Descubre quién llena más tu bandeja y envía esos remitentes a la papelera.
 ```
 
 **Descripción completa** (≤4000)
 ```
-Gmail Cleaner Buddy encuentra los remitentes que más llenan tu bandeja de entrada y te permite limpiarlos con un solo toque.
+Inbox Cleaner Buddy encuentra los remitentes que más llenan tu bandeja de entrada y te permite limpiarlos con un solo toque.
 
 ¿Cansado de miles de boletines, promociones y notificaciones? La app analiza tu cuenta, arma el ranking "Top 10 Infractores" —las direcciones que más correos repetidos te envían— y mueve todos sus correos a la papelera de una vez.
 
@@ -144,7 +148,9 @@ FUNCIONES
 • Categorías automáticas (redes sociales, compras, noticias y más)
 • Interfaz en portugués, inglés, español, francés, italiano, ruso y chino
 
-Recupera el control de tu bandeja de entrada. Descarga Gmail Cleaner Buddy.
+Recupera el control de tu bandeja de entrada. Descarga Inbox Cleaner Buddy.
+
+Funciona con cuentas de Gmail. App independiente, sin vínculo con Google. Gmail es una marca registrada de Google LLC.
 ```
 
 ---
@@ -153,17 +159,17 @@ Recupera el control de tu bandeja de entrada. Descarga Gmail Cleaner Buddy.
 
 **Nom de l'appli** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **Description courte** (≤80)
 ```
-Voyez qui remplit le plus votre Gmail et envoyez ces expéditeurs à la corbeille.
+Voyez qui remplit le plus votre boîte et envoyez ces expéditeurs à la corbeille.
 ```
 
 **Description complète** (≤4000)
 ```
-Gmail Cleaner Buddy identifie les expéditeurs qui encombrent le plus votre boîte de réception et vous laisse les nettoyer d'un simple appui.
+Inbox Cleaner Buddy identifie les expéditeurs qui encombrent le plus votre boîte de réception et vous laisse les nettoyer d'un simple appui.
 
 Fatigué de milliers de newsletters, promotions et notifications ? L'appli analyse votre compte, établit le classement « Top 10 des Indésirables » — les adresses qui vous envoient le plus d'e-mails répétés — et déplace tous leurs e-mails vers la corbeille en une fois.
 
@@ -186,7 +192,9 @@ FONCTIONNALITÉS
 • Catégories automatiques (réseaux sociaux, achats, actualités et plus)
 • Interface en portugais, anglais, espagnol, français, italien, russe et chinois
 
-Reprenez le contrôle de votre boîte de réception. Téléchargez Gmail Cleaner Buddy.
+Reprenez le contrôle de votre boîte de réception. Téléchargez Inbox Cleaner Buddy.
+
+Fonctionne avec les comptes Gmail. Appli indépendante, sans lien avec Google. Gmail est une marque de Google LLC.
 ```
 
 ---
@@ -195,17 +203,17 @@ Reprenez le contrôle de votre boîte de réception. Téléchargez Gmail Cleaner
 
 **Nome dell'app** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **Descrizione breve** (≤80)
 ```
-Scopri chi intasa di più il tuo Gmail e sposta quei mittenti nel cestino.
+Scopri chi intasa di più la tua casella e sposta quei mittenti nel cestino.
 ```
 
 **Descrizione completa** (≤4000)
 ```
-Gmail Cleaner Buddy trova i mittenti che intasano di più la tua casella di posta e ti permette di ripulirli con un solo tocco.
+Inbox Cleaner Buddy trova i mittenti che intasano di più la tua casella di posta e ti permette di ripulirli con un solo tocco.
 
 Stanco di migliaia di newsletter, promozioni e notifiche? L'app analizza il tuo account, crea la classifica "Top 10 Responsabili" — gli indirizzi che ti inviano più email ripetute — e sposta tutte le loro email nel cestino in una volta sola.
 
@@ -228,7 +236,9 @@ FUNZIONALITÀ
 • Categorie automatiche (social, acquisti, notizie e altro)
 • Interfaccia in portoghese, inglese, spagnolo, francese, italiano, russo e cinese
 
-Riprendi il controllo della tua casella di posta. Scarica Gmail Cleaner Buddy.
+Riprendi il controllo della tua casella di posta. Scarica Inbox Cleaner Buddy.
+
+Funziona con gli account Gmail. App indipendente, non affiliata a Google. Gmail è un marchio di Google LLC.
 ```
 
 ---
@@ -237,17 +247,17 @@ Riprendi il controllo della tua casella di posta. Scarica Gmail Cleaner Buddy.
 
 **Название приложения** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **Краткое описание** (≤80)
 ```
-Узнайте, кто забивает ваш Gmail, и отправьте этих отправителей в корзину.
+Узнайте, кто забивает ваш ящик, и отправьте этих отправителей в корзину.
 ```
 
 **Полное описание** (≤4000)
 ```
-Gmail Cleaner Buddy находит отправителей, которые больше всего забивают ваш почтовый ящик, и позволяет очистить их одним касанием.
+Inbox Cleaner Buddy находит отправителей, которые больше всего забивают ваш почтовый ящик, и позволяет очистить их одним касанием.
 
 Устали от тысяч рассылок, промоакций и уведомлений? Приложение анализирует ваш аккаунт, составляет рейтинг «Топ-10 нарушителей» — адреса, которые чаще всего присылают вам повторяющиеся письма, — и разом перемещает все их письма в корзину.
 
@@ -270,7 +280,9 @@ Gmail Cleaner Buddy находит отправителей, которые бо
 • Автоматические категории (соцсети, покупки, новости и другое)
 • Интерфейс на португальском, английском, испанском, французском, итальянском, русском и китайском
 
-Верните контроль над почтовым ящиком. Скачайте Gmail Cleaner Buddy.
+Верните контроль над почтовым ящиком. Скачайте Inbox Cleaner Buddy.
+
+Работает с аккаунтами Gmail. Независимое приложение, не связанное с Google. Gmail — товарный знак Google LLC.
 ```
 
 ---
@@ -279,17 +291,17 @@ Gmail Cleaner Buddy находит отправителей, которые бо
 
 **应用名称** (≤30)
 ```
-Gmail Cleaner Buddy
+Inbox Cleaner Buddy
 ```
 
 **简短说明** (≤80)
 ```
-找出谁在塞满你的 Gmail，一键把这些发件人的邮件移入垃圾箱。
+找出谁在塞满你的收件箱，一键把这些发件人的邮件移入垃圾箱。
 ```
 
 **完整说明** (≤4000)
 ```
-Gmail Cleaner Buddy 找出最占用你收件箱的发件人，让你一键清理。
+Inbox Cleaner Buddy 找出最占用你收件箱的发件人，让你一键清理。
 
 厌倦了成千上万的订阅邮件、促销和通知？应用会分析你的账号，生成「前 10 名骚扰发件人」排行榜——那些反复给你发信最多的地址——并一次性把他们的所有邮件移入垃圾箱。
 
@@ -312,5 +324,7 @@ Gmail Cleaner Buddy 找出最占用你收件箱的发件人，让你一键清理
 • 自动分类（社交媒体、购物、新闻等）
 • 支持葡萄牙语、英语、西班牙语、法语、意大利语、俄语和中文界面
 
-夺回收件箱的控制权。立即下载 Gmail Cleaner Buddy。
+夺回收件箱的控制权。立即下载 Inbox Cleaner Buddy。
+
+适用于 Gmail 账号。本应用为独立应用，与 Google 无关联。Gmail 是 Google LLC 的商标。
 ```
