@@ -134,8 +134,8 @@ exigência dos 12 testadores × 14 dias; dá para ir direto à produção.
 - ✅ **Site verificado no Search Console em 2026-12-06:** `https://mbastida43.github.io/gmailcleanerbuddyapp/`,
       método arquivo HTML (`googleb9b84321e890bc1b.html` na raiz do repo, **não apagar**). No Play
       Console (Detalhes da conta → Site) a URL antiga, que era do SaaS, foi trocada por essa
-- ⬜ **Liberar "Mudança do tipo de conta"** (Detalhes da conta). Fica cinza até o Play Console
-      reconhecer o site: "Enviar solicitação de verificação" → aprovar o pedido (e-mail do Google
+- ✅ **"Mudança do tipo de conta" liberada em 2026-12-06** (Play Console mostra "Site verificado").
+      Como foi: "Enviar solicitação de verificação" → aprovar o pedido (e-mail do Google
       ou Search Console → Configurações → Associações). Depois a conversão pede os dados do
       cartão CNPJ e o D-U-N-S. Alternativa à conta nova abaixo
 - ⬜ **Declarar status de comerciante — só DEPOIS de virar organização.** Prazo do Google:
