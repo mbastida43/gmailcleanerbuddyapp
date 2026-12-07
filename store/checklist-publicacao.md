@@ -127,6 +127,11 @@ exigência dos 12 testadores × 14 dias; dá para ir direto à produção.
       Lembrete agendado: rascunho no Gmail em 03/12 às 09:00. Se for recusado de novo,
       esperar mais um mês. Prazo de até 30 dias recomeça. Quando chegar, o número
       fica fora deste repo, que é público
+      **2026-12-06 (domingo):** reenvio iniciado pelo chat da CIAL D&B, parceira da D&B no Brasil
+      (`pt.cialdnb.com/duns-number`; o formulário do dnb.com é só para empresas dos EUA). Ticket
+      aberto pedindo o D-U-N-S gratuito e perguntando se o CNPJ já está na base. Atendem
+      seg–sex 9h–18h, resposta em até 3 h úteis → esperar retorno na segunda, 07/12. Recusar a
+      opção paga (24–48 h); a gratuita leva até 30 dias úteis
 - ⬜ **Criar uma conta NOVA no Play Console, tipo Organização** — US$ 25. Fluxo iniciado em
       2026-11-09 e parado no perfil para pagamentos, à espera do D-U-N-S. O Google permite
       [converter conta pessoal em organização](https://support.google.com/googleplay/android-developer/answer/13634888?hl=en),
