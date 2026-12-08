@@ -72,10 +72,14 @@ peça orçamento se chegar a esse ponto.
 
 Projeto: `509052485005` (`src/config.ts:17`)
 
-- ⬜ **Tela de consentimento OAuth** → tipo **External**
-- ⬜ Preencher: nome do app, e-mail de suporte, logo, domínio autorizado (`mbastida43.github.io`),
-      link da política de privacidade, e-mail do desenvolvedor
-- ⬜ Adicionar o escopo `gmail.modify` e colar a **justificativa** pronta de
+- ✅ **Tela de consentimento OAuth** → tipo **External**, status *Testando* (3 test users)
+- ✅ **Branding conferido em 2026-12-08:** nome Inbox Cleaner Buddy, e-mail de suporte, logo,
+      página inicial `https://mbastida43.github.io/gmailcleanerbuddyapp/`, política
+      `.../privacy.html`, domínio autorizado `mbastida43.github.io`, e-mail do desenvolvedor.
+      Termos de Serviço em branco (opcional; o app não tem)
+- ✅ **Escopos cadastrados em Acesso a dados (2026-12-08):** `gmail.modify` (restrito) e os básicos
+      `userinfo.email`, `userinfo.profile`, `openid`
+- ⬜ Colar a **justificativa** pronta de
       [`oauth-justificativa-gmail-modify.md`](oauth-justificativa-gmail-modify.md) — confira
       antes o aviso no topo do arquivo
 - ✅ Frase de **Limited Use** já presente na `privacy.html` (verificado): *"Gmail Cleaner
